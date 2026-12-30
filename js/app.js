@@ -6,7 +6,7 @@ const app = document.getElementById('app'), toastBox = document.getElementById('
 const h = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
 const $ = (s, el = document) => el.querySelector(s), byId = id => state.users.find(u => u.id === id);
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
-const NOTE = 'Improved version, built in 2026. The original was a Foundation group project completed in 2023.';
+const NOTE = 'Improved version, built in 2026. The original was a Foundation group project completed in July 2023.';
 let state = D.load(), kept = true, user = byId(D.me.get()) || null, reg = null, give = null, sel = [], picture = '', table = 'iv', prefill = {}, first = true;
 
 const change = fn => { if (kept) state = D.load(); state = fn(state); const ok = D.save(state); if (!ok && kept) toast('This browser cannot save. Your changes stay until you close this page.'); kept = ok; };
