@@ -55,7 +55,7 @@ The first version was a Windows program made with Visual Basic .NET and a Micros
 
 ## Project structure
 
-| To change | Go to |
+| Section | File Location |
 | --- | --- |
 | Colours and layout | `css/app.css` |
 | Rules for donations and forms | `js/rules.js` |
