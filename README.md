@@ -8,7 +8,7 @@ No installation or account is required, and your changes stay in your browser.
 
 Choose a user category, press "Fill in a sample account" and sign in. A business offers food, a volunteer joins the donation, and the food bank sees what is coming. The website opens with sample data, so you can try it immediately.
 
-> Improved version, built in 2026. The original was a foundation group project completed in 2023.
+> Improved version, built in 2026. The original was a Foundation group project completed in 2023.
 
 ## Screenshots
 
